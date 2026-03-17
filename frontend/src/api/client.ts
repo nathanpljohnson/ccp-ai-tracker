@@ -3,6 +3,7 @@ import axios from 'axios'
 export const api = axios.create({
   baseURL: '/api',
   headers: { 'Content-Type': 'application/json' },
+  timeout: 15_000,
 })
 
 export interface Statement {
@@ -32,12 +33,16 @@ export interface StatementsPage {
   items: Statement[]
 }
 
+export interface SpeakerCount { speaker: string; count: number }
+export interface TagCount     { tag: string; count: number }
+
 export interface SiteStats {
   total_statements: number
   tagged_statements: number
   avg_safety_score?: number
-  top_speakers: { speaker: string; count: number }[]
+  top_speakers: SpeakerCount[]
   safety_score_distribution: Record<string, number>
+  recent_7d: number
 }
 
 export interface Filters {
@@ -59,7 +64,7 @@ export async function fetchStatements(filters: Filters = {}): Promise<Statements
   const params = new URLSearchParams()
   Object.entries(filters).forEach(([k, v]) => {
     if (v === undefined || v === null || v === '') return
-    if (Array.isArray(v)) v.forEach(item => params.append(k, item))
+    if (Array.isArray(v)) v.forEach(item => params.append(k, String(item)))
     else params.set(k, String(v))
   })
   const { data } = await api.get<StatementsPage>('/statements', { params })
@@ -76,12 +81,23 @@ export async function fetchStats(): Promise<SiteStats> {
   return data
 }
 
-export async function fetchSpeakers(): Promise<string[]> {
-  const { data } = await api.get<string[]>('/speakers')
+export async function fetchSpeakers(): Promise<SpeakerCount[]> {
+  const { data } = await api.get<SpeakerCount[]>('/speakers')
   return data
 }
 
-export async function fetchTags(): Promise<string[]> {
-  const { data } = await api.get<string[]>('/tags')
+export async function fetchTags(): Promise<TagCount[]> {
+  const { data } = await api.get<TagCount[]>('/tags')
   return data
+}
+
+/** Build an export URL that preserves current filters. Opens directly in browser. */
+export function exportUrl(filters: Filters, fmt: 'csv' | 'json'): string {
+  const params = new URLSearchParams({ fmt })
+  Object.entries(filters).forEach(([k, v]) => {
+    if (v === undefined || v === null || v === '' || k === 'page' || k === 'page_size' || k === 'sort_by' || k === 'sort_dir') return
+    if (Array.isArray(v)) v.forEach(item => params.append(k, String(item)))
+    else params.set(k, String(v))
+  })
+  return `/api/statements/export?${params}`
 }

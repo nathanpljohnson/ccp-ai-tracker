@@ -1,51 +1,15 @@
-import React from 'react'
-import { Filters } from '../api/client'
+import React, { useState } from 'react'
+import { Filters, SpeakerCount, TagCount } from '../api/client'
 
 interface Props {
   filters: Filters
-  speakers: string[]
-  tags: string[]
+  speakers: SpeakerCount[]
+  tags: TagCount[]
   onChange: (f: Partial<Filters>) => void
 }
 
-const s: Record<string, React.CSSProperties> = {
-  sidebar: {
-    width: 240,
-    flexShrink: 0,
-    background: '#161b27',
-    border: '1px solid #1e2a3a',
-    borderRadius: 8,
-    padding: 16,
-    height: 'fit-content',
-  },
-  section: { marginBottom: 20 },
-  label: { display: 'block', fontSize: 11, textTransform: 'uppercase', color: '#64748b', marginBottom: 6, letterSpacing: 1 },
-  input: {
-    width: '100%',
-    background: '#0f1623',
-    border: '1px solid #1e2a3a',
-    borderRadius: 4,
-    color: '#e2e8f0',
-    padding: '4px 8px',
-    fontSize: 13,
-  },
-  checkRow: { display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4, fontSize: 13, cursor: 'pointer' },
-  range: { width: '100%', accentColor: '#3b82f6' },
-  h3: { fontSize: 14, fontWeight: 700, marginBottom: 16, color: '#94a3b8' },
-  clearBtn: {
-    width: '100%',
-    marginTop: 8,
-    padding: '6px 0',
-    background: '#1e2a3a',
-    border: '1px solid #334155',
-    borderRadius: 4,
-    color: '#94a3b8',
-    cursor: 'pointer',
-    fontSize: 12,
-  },
-}
-
 export function FilterSidebar({ filters, speakers, tags, onChange }: Props) {
+  const [speakerSearch, setSpeakerSearch] = useState('')
   const selectedSpeakers = filters.speaker || []
   const selectedTags = filters.tags || []
 
@@ -63,85 +27,114 @@ export function FilterSidebar({ filters, speakers, tags, onChange }: Props) {
     onChange({ tags: next })
   }
 
+  const filteredSpeakers = speakers.filter(s =>
+    !speakerSearch || s.speaker.toLowerCase().includes(speakerSearch.toLowerCase())
+  )
+
+  const hasFilters =
+    selectedSpeakers.length > 0 ||
+    selectedTags.length > 0 ||
+    !!filters.date_from ||
+    !!filters.date_to ||
+    (!!filters.min_safety_score && filters.min_safety_score > 0) ||
+    !!filters.tagged_only
+
   return (
-    <aside style={s.sidebar}>
-      <h3 style={s.h3}>Filters</h3>
+    <aside className="sidebar">
+      <h3>
+        Filters{' '}
+        {hasFilters && <span style={{ color: '#3b82f6', fontSize: '.72rem' }}>●</span>}
+      </h3>
 
-      <div style={s.section}>
-        <label style={s.label}>Date range</label>
+      <div className="filter-section">
+        <label className="filter-label">Date range</label>
         <input
           type="date"
-          style={{ ...s.input, marginBottom: 4 }}
+          className="filter-input"
           value={filters.date_from || ''}
-          onChange={e => onChange({ date_from: e.target.value })}
+          onChange={e => onChange({ date_from: e.target.value || undefined })}
         />
         <input
           type="date"
-          style={s.input}
+          className="filter-input"
           value={filters.date_to || ''}
-          onChange={e => onChange({ date_to: e.target.value })}
+          onChange={e => onChange({ date_to: e.target.value || undefined })}
         />
       </div>
 
-      <div style={s.section}>
-        <label style={s.label}>
-          Min safety score: {filters.min_safety_score?.toFixed(1) ?? '0.0'}
+      <div className="filter-section">
+        <label className="filter-label">
+          Min safety score:{' '}
+          <strong style={{ color: '#e2e8f0' }}>{(filters.min_safety_score ?? 0).toFixed(1)}</strong>
         </label>
-        <input
-          type="range"
-          min={0} max={1} step={0.1}
-          style={s.range}
-          value={filters.min_safety_score ?? 0}
-          onChange={e => onChange({ min_safety_score: parseFloat(e.target.value) })}
-        />
+        <div className="range-wrap">
+          <input
+            type="range" min={0} max={1} step={0.1}
+            value={filters.min_safety_score ?? 0}
+            onChange={e => {
+              const v = parseFloat(e.target.value)
+              onChange({ min_safety_score: v > 0 ? v : undefined })
+            }}
+          />
+        </div>
+        <div className="range-val">0.0 = any &nbsp;·&nbsp; 1.0 = critical only</div>
       </div>
 
-      <div style={s.section}>
-        <label style={s.label}>Tagged only</label>
-        <label style={s.checkRow}>
+      <div className="filter-section">
+        <label className="check-row">
           <input
             type="checkbox"
             checked={!!filters.tagged_only}
-            onChange={e => onChange({ tagged_only: e.target.checked })}
+            onChange={e => onChange({ tagged_only: e.target.checked || undefined })}
           />
-          Show only AI-tagged
+          AI-tagged only
         </label>
       </div>
 
       {speakers.length > 0 && (
-        <div style={s.section}>
-          <label style={s.label}>Speaker</label>
-          {speakers.slice(0, 20).map(sp => (
-            <label key={sp} style={s.checkRow}>
-              <input
-                type="checkbox"
-                checked={selectedSpeakers.includes(sp)}
-                onChange={() => toggleSpeaker(sp)}
-              />
-              {sp}
-            </label>
-          ))}
+        <div className="filter-section">
+          <label className="filter-label">
+            Speaker
+            {selectedSpeakers.length > 0 && (
+              <span style={{ color: '#3b82f6', marginLeft: 6 }}>({selectedSpeakers.length})</span>
+            )}
+          </label>
+          {speakers.length > 6 && (
+            <input
+              className="filter-input"
+              placeholder="Search speakers…"
+              value={speakerSearch}
+              onChange={e => setSpeakerSearch(e.target.value)}
+              style={{ marginBottom: 6 }}
+            />
+          )}
+          <div style={{ maxHeight: 200, overflowY: 'auto' }}>
+            {filteredSpeakers.map(({ speaker, count }) => (
+              <label key={speaker} className="check-row">
+                <input
+                  type="checkbox"
+                  checked={selectedSpeakers.includes(speaker)}
+                  onChange={() => toggleSpeaker(speaker)}
+                />
+                <span style={{ flex: 1, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                  {speaker}
+                </span>
+                <span style={{ color: 'var(--text-dim)', fontSize: '.7rem', flexShrink: 0 }}>{count}</span>
+              </label>
+            ))}
+          </div>
         </div>
       )}
 
       {tags.length > 0 && (
-        <div style={s.section}>
-          <label style={s.label}>Topics</label>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>
-            {tags.map(tag => (
+        <div className="filter-section">
+          <label className="filter-label">Topics</label>
+          <div className="tag-cloud">
+            {tags.slice(0, 30).map(({ tag }) => (
               <button
                 key={tag}
+                className={`tag-pill${selectedTags.includes(tag) ? ' active' : ''}`}
                 onClick={() => toggleTag(tag)}
-                style={{
-                  padding: '2px 8px',
-                  borderRadius: 12,
-                  fontSize: 11,
-                  cursor: 'pointer',
-                  border: '1px solid',
-                  borderColor: selectedTags.includes(tag) ? '#3b82f6' : '#334155',
-                  background: selectedTags.includes(tag) ? '#1d4ed8' : 'transparent',
-                  color: selectedTags.includes(tag) ? '#fff' : '#94a3b8',
-                }}
               >
                 {tag}
               </button>
@@ -151,14 +144,10 @@ export function FilterSidebar({ filters, speakers, tags, onChange }: Props) {
       )}
 
       <button
-        style={s.clearBtn}
+        className="btn-clear"
         onClick={() => onChange({
-          speaker: [],
-          tags: [],
-          date_from: '',
-          date_to: '',
-          min_safety_score: 0,
-          tagged_only: false,
+          speaker: [], tags: [], date_from: undefined, date_to: undefined,
+          min_safety_score: undefined, tagged_only: undefined,
         })}
       >
         Clear all filters
