@@ -15,9 +15,11 @@ logger = logging.getLogger(__name__)
 
 BASE = "https://english.news.cn"
 
+# List pages contain ../YYYYMMDD/hash/c.html relative links
 SECTION_URLS = [
-    f"{BASE}/china/",
-    f"{BASE}/world/",
+    f"{BASE}/list/china-science.htm",
+    f"{BASE}/list/china-business.htm",
+    f"{BASE}/list/latestnews.htm",
 ]
 
 # Stricter keywords — must match as a meaningful phrase, not just "AI"
@@ -83,18 +85,17 @@ class XinhuaScraper(BaseScraper):
         resp = self.get(section_url)
         soup = BeautifulSoup(resp.text, "html.parser")
 
+        # Resolve relative URLs against list page base
+        from urllib.parse import urljoin
         links = []
+        seen_urls = set()
         for a in soup.find_all("a", href=True):
             href = a["href"]
             link_text = a.get_text(strip=True)
             if "/c.html" in href or "/c_" in href:
-                if href.startswith("http"):
-                    full_url = href
-                elif href.startswith("../"):
-                    full_url = BASE + "/" + href.lstrip("./")
-                else:
-                    full_url = BASE + href
-                if any(kw.lower() in link_text.lower() for kw in STRONG_AI_KEYWORDS):
+                full_url = urljoin(section_url, href)
+                if full_url not in seen_urls:
+                    seen_urls.add(full_url)
                     links.append((full_url, link_text))
 
         statements = []

@@ -19,6 +19,7 @@ BASE = "https://www.globaltimes.cn"
 SECTION_URLS = [
     f"{BASE}/china/index.html",
     f"{BASE}/opinion/index.html",
+    f"{BASE}/Editors_Pick/index.html",
 ]
 
 
@@ -40,13 +41,16 @@ class GlobalTimesScraper(BaseScraper):
         resp = self.get(section_url)
         soup = BeautifulSoup(resp.text, "html.parser")
 
+        # Collect all article links — filter by body content, not title
         links = []
+        seen_urls = set()
         for a in soup.find_all("a", href=True):
             href = a["href"]
             link_text = a.get_text(strip=True)
-            if "/page/" in href and ".shtml" in href:
+            if "/page/" in href and ".shtml" in href and len(link_text) > 10:
                 full_url = href if href.startswith("http") else BASE + href
-                if any(kw.lower() in link_text.lower() for kw in AI_KEYWORDS_EN):
+                if full_url not in seen_urls:
+                    seen_urls.add(full_url)
                     links.append((full_url, link_text))
 
         statements = []

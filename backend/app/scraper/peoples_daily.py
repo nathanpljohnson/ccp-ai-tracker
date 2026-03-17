@@ -16,10 +16,10 @@ logger = logging.getLogger(__name__)
 
 BASE = "https://en.people.cn"
 
-SECTION_URLS = [
-    f"{BASE}/202936/index.html",   # Sci-Tech
-    f"{BASE}/90785/index.html",    # Politics
-    f"{BASE}/90882/index.html",    # Society
+# People's Daily homepage lists today's articles across all sections
+LISTING_URLS = [
+    f"{BASE}/",           # Homepage — all today's articles
+    f"{BASE}/90785/index.html",  # Politics
 ]
 
 
@@ -29,7 +29,7 @@ class PeoplesDailyScraper(BaseScraper):
 
     def scrape(self) -> list[RawStatement]:
         results = []
-        for section_url in SECTION_URLS:
+        for section_url in LISTING_URLS:
             try:
                 results.extend(self._scrape_section(section_url))
             except Exception as e:
@@ -41,14 +41,16 @@ class PeoplesDailyScraper(BaseScraper):
         resp = self.get(section_url)
         soup = BeautifulSoup(resp.text, "html.parser")
 
+        # Collect all /n3/ article links (don't filter by title — check body instead)
         links = []
+        seen_urls = set()
         for a in soup.find_all("a", href=True):
             href = a["href"]
-            link_text = a.get_text(strip=True)
             if "/n3/" in href:
                 full_url = href if href.startswith("http") else BASE + href
-                if any(kw.lower() in link_text.lower() for kw in AI_KEYWORDS_EN):
-                    links.append((full_url, link_text))
+                if full_url not in seen_urls:
+                    seen_urls.add(full_url)
+                    links.append((full_url, a.get_text(strip=True)))
 
         statements = []
         for url, title in links[:15]:
@@ -65,7 +67,8 @@ class PeoplesDailyScraper(BaseScraper):
         soup = BeautifulSoup(resp.text, "html.parser")
 
         body = (
-            soup.find("div", id="p_content")
+            soup.find("div", class_="d2txtCon")
+            or soup.find("div", id="p_content")
             or soup.find("div", class_="article_box")
             or soup.find("div", class_="content")
             or soup.find("article")
