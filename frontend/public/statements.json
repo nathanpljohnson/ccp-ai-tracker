@@ -1,0 +1,998 @@
+[
+  {
+    "id": 38,
+    "speaker": "CCP Official",
+    "role": null,
+    "organization": "People's Daily / CCP",
+    "date": "2026-08-07",
+    "venue_event": "China Dynamics: China's new 'new three' unlocks vast opportunities",
+    "quote_en": "Editor's note: Artificial intelligence, robotics and innovative drugs, dubbed the \"new 'new three',\" are driving a rapid shift in China's foreign trade from exporting products to exporting innovation.",
+    "quote_zh": null,
+    "translation_source": "People's Daily (Official English)",
+    "source_url": "https://en.people.cn/n3/2026/0807/c90000-20486569.html",
+    "topic_tags": [
+      "AI",
+      "artificial intelligence",
+      "exports",
+      "industrial policy",
+      "innovation",
+      "robotics",
+      "trade policy"
+    ],
+    "ai_safety_score": 0.3,
+    "ai_safety_summary": "State-media framing of AI, robotics, and innovative drugs as the 'new new three' export drivers — industrial-policy and international-competitiveness framing rather than direct safety content.",
+    "ai_safety_categories": [
+      "international_competition"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-08-07T20:37:19.117391",
+    "tagged_at": "2026-08-07T20:45:46.143324",
+    "created_at": "2026-08-07T20:37:19",
+    "updated_at": "2026-08-07T20:45:46"
+  },
+  {
+    "id": 37,
+    "speaker": "Zhu Yiming",
+    "role": null,
+    "organization": "Xinhua / Chinese Government",
+    "date": "2026-08-06",
+    "venue_event": "Economic Watch: IPO, innovation and industry: what a chipmaker's rise tells about China's push in memory sector",
+    "quote_en": "As the generative AI boom drives unprecedented demand for memory chips, the company has carved out a formidable foothold in a sector where DRAM, one of the two primary memory chips and a cornerstone of the semiconductor industry, serves as a high-capacity \"scratchpad\" for computing systems, temporarily storing and retrieving active data.",
+    "quote_zh": null,
+    "translation_source": "Xinhua News (Official English)",
+    "source_url": "https://english.news.cn/20260806/215041254e4f4982b86482f028c99919/c.html",
+    "topic_tags": [
+      "AI",
+      "DRAM",
+      "chip industry",
+      "compute hardware",
+      "generative AI",
+      "semiconductors"
+    ],
+    "ai_safety_score": 0.25,
+    "ai_safety_summary": "Industry reporting on generative AI driving memory-chip (DRAM) demand and China's semiconductor positioning. Safety relevance is peripheral, limited to compute-supply-chain and tech-competition framing.",
+    "ai_safety_categories": [
+      "international_competition"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-08-07T20:37:07.833775",
+    "tagged_at": "2026-08-07T20:45:46.143200",
+    "created_at": "2026-08-07T20:37:07",
+    "updated_at": "2026-08-07T20:45:46"
+  },
+  {
+    "id": 36,
+    "speaker": "CCP Official",
+    "role": null,
+    "organization": "People's Daily / CCP",
+    "date": "2026-05-09",
+    "venue_event": "China pledges to step up algorithm governance on lifestyle service platforms",
+    "quote_en": "BEIJING, May 8 (Xinhua) -- China's cyberspace regulator on Friday pledged to step up regulation of algorithms used by lifestyle service platforms to address issues such as discriminatory order allocation, unfair pricing and excessive delivery penalties.",
+    "quote_zh": null,
+    "translation_source": "People's Daily (Official English)",
+    "source_url": "https://en.people.cn/n3/2026/0509/c90000-20454213.html",
+    "topic_tags": [
+      "AI",
+      "CAC",
+      "algorithm",
+      "algorithm regulation",
+      "algorithmic fairness",
+      "gig workers",
+      "platform economy"
+    ],
+    "ai_safety_score": 0.5,
+    "ai_safety_summary": "China's cyberspace regulator (CAC) pledging stricter regulation of platform algorithms over discriminatory allocation, unfair pricing, and delivery penalties — a concrete algorithmic-governance enforcement action with worker-welfare implications.",
+    "ai_safety_categories": [
+      "governance_regulation",
+      "labor_economic"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-05-09T07:00:28.903676",
+    "tagged_at": "2026-08-07T20:45:46.143052",
+    "created_at": "2026-05-09T07:00:28",
+    "updated_at": "2026-08-07T20:45:46"
+  },
+  {
+    "id": 33,
+    "speaker": "CCP Official",
+    "role": null,
+    "organization": "Xinhua / Chinese Government",
+    "date": "2026-05-08",
+    "venue_event": "China to boost mutual empowerment of AI, energy",
+    "quote_en": "BEIJING, May 8 (Xinhua) -- Chinese authorities have recently issued an action plan that aims to promote the mutual empowerment of artificial intelligence (AI) and energy.",
+    "quote_zh": null,
+    "translation_source": "Xinhua News (Official English)",
+    "source_url": "https://english.news.cn/20260508/27751788337e4bc385a35c2423d98280/c.html",
+    "topic_tags": [
+      "Energy",
+      "Policy",
+      "Infrastructure",
+      "Economic Development",
+      "China",
+      "artificial intelligence",
+      "AI"
+    ],
+    "ai_safety_score": 0.3,
+    "ai_safety_summary": "The statement announces a state-level action plan focusing on integrating AI and energy, which is primarily an economic and infrastructure development initiative. While it reflects state policy direction, it does not address specific AI safety risks, control mechanisms, or governance limitations.",
+    "ai_safety_categories": [
+      "governance_regulation",
+      "other_safety"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-05-09T07:00:16.182666",
+    "tagged_at": "2026-08-07T20:42:51.497651",
+    "created_at": "2026-05-09T07:00:16",
+    "updated_at": "2026-08-07T20:42:51"
+  },
+  {
+    "id": 32,
+    "speaker": "CCP Official",
+    "role": null,
+    "organization": "Xinhua / Chinese Government",
+    "date": "2026-05-08",
+    "venue_event": "China unveils guidelines to regulate, boost innovative development of AI agents",
+    "quote_en": "BEIJING, May 8 (Xinhua) -- Chinese authorities have issued implementation guidelines to promote the standardized application and innovative development of artificial intelligence (AI) agents, amid the country's accelerated push to advance the \"AI plus\" action.",
+    "quote_zh": null,
+    "translation_source": "Xinhua News (Official English)",
+    "source_url": "https://english.news.cn/20260508/dedab02505514167857f24ad967e75ad/c.html",
+    "topic_tags": [
+      "AI governance",
+      "Standardization",
+      "China AI policy",
+      "large language model",
+      "intelligent",
+      "AI plus",
+      "AI agents",
+      "artificial intelligence",
+      "Implementation guidelines",
+      "AI"
+    ],
+    "ai_safety_score": 0.4,
+    "ai_safety_summary": "The issuance of implementation guidelines signals a formal governmental effort to standardize and promote AI agent development. This indicates a focus on domestic governance and control mechanisms to manage the rapid deployment of AI technologies.",
+    "ai_safety_categories": [
+      "governance_regulation",
+      "domestic_surveillance",
+      "other_safety"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-05-09T07:00:16.180540",
+    "tagged_at": "2026-08-07T20:42:22.166617",
+    "created_at": "2026-05-09T07:00:16",
+    "updated_at": "2026-08-07T20:42:22"
+  },
+  {
+    "id": 35,
+    "speaker": "CCP Official",
+    "role": null,
+    "organization": "Xinhua / Chinese Government",
+    "date": "2026-05-04",
+    "venue_event": "China Focus: Data center engineers working silently behind booming AI services",
+    "quote_en": "HOHHOT, May 4 (Xinhua) -- As artificial intelligence (AI) increasingly integrates into people's daily lives, many have grown accustomed to its smooth services: large models answering questions in seconds, map navigation apps precisely planning routes, and AI assistants quickly ordering takeout...",
+    "quote_zh": null,
+    "translation_source": "Xinhua News (Official English)",
+    "source_url": "https://english.news.cn/20260504/221cd88131594a62ad337bc4eecbab81/c.html",
+    "topic_tags": [
+      "AI",
+      "AI services",
+      "artificial intelligence",
+      "consumer AI",
+      "daily life",
+      "intelligent",
+      "large models"
+    ],
+    "ai_safety_score": 0.15,
+    "ai_safety_summary": "Routine coverage of consumer AI adoption in daily life (large models, navigation, assistants). Minimal direct safety content, though it reflects growing societal dependence on AI systems.",
+    "ai_safety_categories": [
+      "other_safety"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-05-09T07:00:16.183006",
+    "tagged_at": "2026-08-07T20:45:46.142815",
+    "created_at": "2026-05-09T07:00:16",
+    "updated_at": "2026-08-07T20:45:46"
+  },
+  {
+    "id": 34,
+    "speaker": "Xu Huayang",
+    "role": null,
+    "organization": "Xinhua / Chinese Government",
+    "date": "2026-05-04",
+    "venue_event": "China Focus: China's embodied AI robots take on high-risk industrial frontiers",
+    "quote_en": "This is not a scene from a science fiction film, but a real-world application of China's latest foray into the global tech race: embodied artificial intelligence (AI) for high-risk industrial tasks.",
+    "quote_zh": null,
+    "translation_source": "Xinhua News (Official English)",
+    "source_url": "https://english.news.cn/20260504/5ddd230c75634bffb452501cb7071eb1/c.html",
+    "topic_tags": [
+      "industrial automation",
+      "high-risk applications",
+      "global tech race",
+      "embodied AI",
+      "AI deployment",
+      "safety standards",
+      "artificial intelligence",
+      "AI"
+    ],
+    "ai_safety_score": 0.65,
+    "ai_safety_summary": "The statement highlights the deployment of embodied AI in high-risk industrial settings, which raises immediate safety concerns regarding physical reliability, failure modes, and operational safety standards. Furthermore, framing this as a 'global tech race' emphasizes the strategic and competitive nature of AI development.",
+    "ai_safety_categories": [
+      "military_dual_use",
+      "international_competition",
+      "safety_research",
+      "other_safety"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-05-09T07:00:16.182867",
+    "tagged_at": "2026-08-07T20:43:26.255363",
+    "created_at": "2026-05-09T07:00:16",
+    "updated_at": "2026-08-07T20:43:26"
+  },
+  {
+    "id": 31,
+    "speaker": "CCP Official",
+    "role": null,
+    "organization": "Xinhua / Chinese Government",
+    "date": "2026-03-17",
+    "venue_event": "Interview: China's high-tech driven development to reinforce its role as global growth engine, says economist",
+    "quote_en": "by Martina Fuchs GENEVA, March 17 (Xinhua) -- China's emphasis on high-tech and the large-scale industrial development of emerging technologies, such as artificial intelligence and digital technologies, will further cement the country's position as a global growth engine, said an economist.",
+    "quote_zh": null,
+    "translation_source": "Xinhua News (Official English)",
+    "source_url": "https://english.news.cn/20260317/6c1b15987abe471ba9ec0abad31c4e2e/c.html",
+    "topic_tags": [
+      "artificial intelligence",
+      "technological advancement",
+      "economic growth",
+      "AI",
+      "AI development"
+    ],
+    "ai_safety_score": 0.4,
+    "ai_safety_summary": "The statement mentions China's emphasis on artificial intelligence and digital technologies as part of its growth strategy but does not address specific AI safety concerns or governance mechanisms.",
+    "ai_safety_categories": [
+      "other_safety"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T22:15:34.022844",
+    "tagged_at": "2026-03-17T22:16:49.145483",
+    "created_at": "2026-03-17T22:15:34",
+    "updated_at": "2026-03-17T22:16:49"
+  },
+  {
+    "id": 29,
+    "speaker": "Tenzin Norbu",
+    "role": null,
+    "organization": "Xinhua / Chinese Government",
+    "date": "2026-03-16",
+    "venue_event": "Tibetan large language model DeepZang unveiled in China",
+    "quote_en": "LHASA, March 16 (Xinhua) -- DeepZang, a large language model designed for the Tibetan language, was unveiled Sunday in Lhasa, capital of southwest China's Xizang Autonomous Region.",
+    "quote_zh": null,
+    "translation_source": "Xinhua News (Official English)",
+    "source_url": "https://english.news.cn/20260316/a9e7feb3a80747fe97cc8fa8bee9b73b/c.html",
+    "topic_tags": [
+      "artificial intelligence",
+      "large language model",
+      "AI development",
+      "language models",
+      "AI",
+      "generative AI",
+      "intelligent",
+      "Tibetan language"
+    ],
+    "ai_safety_score": 0.2,
+    "ai_safety_summary": "The statement mentions a large language model designed for the Tibetan language but does not discuss any aspects of AI risks, governance, or safety.",
+    "ai_safety_categories": [
+      "other_safety"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T22:15:34.022259",
+    "tagged_at": "2026-03-17T22:16:33.913517",
+    "created_at": "2026-03-17T22:15:34",
+    "updated_at": "2026-03-17T22:16:33"
+  },
+  {
+    "id": 30,
+    "speaker": "Ge Minghua",
+    "role": null,
+    "organization": "Xinhua / Chinese Government",
+    "date": "2026-03-15",
+    "venue_event": "China Focus: China advances AI-powered digital healthcare for higher medical efficiency, accessibility",
+    "quote_en": "BEIJING, March 15 (Xinhua) -- From artificial intelligence (AI)-assisted diagnosis to smart health platforms, China is intensifying efforts to embed AI across its evolving digital healthcare ecosystem, seeking to further boost efficiency and broaden access to quality medical services.",
+    "quote_zh": null,
+    "translation_source": "Xinhua News (Official English)",
+    "source_url": "https://english.news.cn/20260315/a98d00f541974687b852e24268c7a111/c.html",
+    "topic_tags": [
+      "artificial intelligence",
+      "Efficiency",
+      "AI in Healthcare",
+      "Access to Medical Services",
+      "AI",
+      "intelligent"
+    ],
+    "ai_safety_score": 0.4,
+    "ai_safety_summary": "The statement discusses China's efforts to integrate AI into healthcare, focusing on efficiency and access to medical services. While it mentions AI development, there is no explicit discussion of AI risks, control mechanisms, or governance.",
+    "ai_safety_categories": [
+      "other_safety"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T22:15:34.022643",
+    "tagged_at": "2026-03-17T22:16:41.861297",
+    "created_at": "2026-03-17T22:15:34",
+    "updated_at": "2026-03-17T22:16:41"
+  },
+  {
+    "id": 28,
+    "speaker": "Xi Jinping",
+    "role": "General Secretary, CCP; President of China",
+    "organization": "CCP Central Committee",
+    "date": "2025-01-13",
+    "venue_event": "Politburo collective study session on AI and new quality productive forces",
+    "quote_en": "Artificial intelligence is an important driver of new quality productive forces. We must prevent the risks of AI being used to generate false information, invade personal privacy, and undermine social stability. The Party must maintain overall leadership over AI development trajectories.",
+    "quote_zh": "人工智能是新质生产力的重要驱动力。要防范人工智能被用于制造虚假信息、侵犯个人隐私、破坏社会稳定等风险。党要对人工智能发展方向保持总体领导。",
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.xinhuanet.com/politics/leaders/2025-01/13/c_1310589721.htm",
+    "topic_tags": [
+      "CCP leadership",
+      "AI safety",
+      "AI governance",
+      "disinformation",
+      "risk management",
+      "personal privacy",
+      "social stability",
+      "new quality productive forces",
+      "AI risks"
+    ],
+    "ai_safety_score": 0.7,
+    "ai_safety_summary": "The statement highlights risks associated with AI and emphasizes the need for governance and leadership over its development, indicating moderate relevance to AI safety.",
+    "ai_safety_categories": [
+      "alignment_control",
+      "governance_regulation"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.160487",
+    "tagged_at": "2026-03-17T20:06:56.319062",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:06:56"
+  },
+  {
+    "id": 11,
+    "speaker": "Xi Jinping",
+    "role": "General Secretary, CCP; President of China",
+    "organization": "CCP Central Committee",
+    "date": "2024-11-19",
+    "venue_event": "G20 Summit, Rio de Janeiro",
+    "quote_en": "Artificial intelligence is a double-edged sword. We should work together to promote AI development for the good of humanity, ensure that AI development does not go out of control, and build consensus on AI governance.",
+    "quote_zh": "人工智能是一把双刃剑。我们要共同推动人工智能造福人类，确保人工智能发展不失控，就人工智能治理凝聚共识。",
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.xinhuanet.com/world/2024-11/20/c_1310382042.htm",
+    "topic_tags": [
+      "G20",
+      "AI safety",
+      "AI control",
+      "AI double-edged sword",
+      "AI governance",
+      "responsible AI development",
+      "collective action"
+    ],
+    "ai_safety_score": 0.7,
+    "ai_safety_summary": "The statement acknowledges the dual nature of AI and emphasizes the need for collective action to ensure its responsible development and governance.",
+    "ai_safety_categories": [
+      "alignment_control",
+      "governance_regulation"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.158534",
+    "tagged_at": "2026-03-17T20:04:48.317648",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:04:48"
+  },
+  {
+    "id": 27,
+    "speaker": "Zheng Shanjie",
+    "role": "Chairman, National Development and Reform Commission (NDRC)",
+    "organization": "NDRC",
+    "date": "2024-10-23",
+    "venue_event": "Press conference, State Council Information Office",
+    "quote_en": "China will establish a national AI safety governance authority, strengthen pre-deployment safety evaluations of frontier AI models, and create a red-teaming mechanism to identify AI risks before products reach the market.",
+    "quote_zh": null,
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.scio.gov.cn/live/2024/55699/index.htm",
+    "topic_tags": [
+      "AI safety",
+      "AI governance",
+      "technology regulation",
+      "AI regulation",
+      "AI risk management",
+      "frontier AI",
+      "red-teaming",
+      "national security",
+      "AI evaluation"
+    ],
+    "ai_safety_score": 0.7,
+    "ai_safety_summary": "The statement indicates China's intention to establish a national AI safety governance authority and strengthen pre-deployment safety evaluations of frontier AI models, which are significant steps towards ensuring AI safety.",
+    "ai_safety_categories": [
+      "governance_regulation",
+      "alignment_control"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.160383",
+    "tagged_at": "2026-03-17T20:06:48.991811",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:06:48"
+  },
+  {
+    "id": 25,
+    "speaker": "Xi Jinping",
+    "role": "General Secretary, CCP; President of China",
+    "organization": "CCP Central Committee",
+    "date": "2024-09-20",
+    "venue_event": "AI Safety International Summit (via video), Virtual",
+    "quote_en": "We must strengthen global cooperation on AI security, establish an international AI safety research network, share information on AI risks and incidents, and ensure AI is aligned with human values and does not pose existential risks to humanity.",
+    "quote_zh": null,
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.xinhuanet.com/world/2024-09/20/c_1311432001.htm",
+    "topic_tags": [
+      "AI safety",
+      "AI governance",
+      "human-centric AI",
+      "risk management",
+      "international cooperation",
+      "global cooperation",
+      "existential risk",
+      "AI alignment",
+      "AI risks"
+    ],
+    "ai_safety_score": 0.9,
+    "ai_safety_summary": "The statement emphasizes global cooperation on AI security, sharing information on risks and incidents, and aligning AI with human values, indicating a strong focus on AI safety.",
+    "ai_safety_categories": [
+      "alignment_control",
+      "governance_regulation",
+      "international_competition",
+      "existential_risk"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.160173",
+    "tagged_at": "2026-03-17T20:06:34.285549",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:06:34"
+  },
+  {
+    "id": 20,
+    "speaker": "Zhong Shan",
+    "role": "Director, Central Policy Research Office (formerly Minister of Commerce)",
+    "organization": "CCP Central Policy Research Office",
+    "date": "2024-09-05",
+    "venue_event": "World Artificial Intelligence Conference (WAIC) 2024, Shanghai",
+    "quote_en": "We must prevent AI from being used as a tool for technological hegemony and weaponization. China firmly opposes the abuse of export controls and sanctions to suppress other countries AI development.",
+    "quote_zh": null,
+    "translation_source": "Global Times",
+    "source_url": "https://www.globaltimes.cn/page/202409/1319872.shtml",
+    "topic_tags": [
+      "sanctions",
+      "AI governance",
+      "export controls",
+      "WAIC",
+      "technology hegemony",
+      "technological hegemony",
+      "AI policy",
+      "AI weaponization"
+    ],
+    "ai_safety_score": 0.7,
+    "ai_safety_summary": "The statement highlights China's opposition to the weaponization and hegemony of AI, indicating concerns about military dual-use and international competition.",
+    "ai_safety_categories": [
+      "military_dual_use",
+      "international_competition"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.159650",
+    "tagged_at": "2026-03-17T20:05:53.718170",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:05:53"
+  },
+  {
+    "id": 22,
+    "speaker": "Xi Jinping",
+    "role": "General Secretary, CCP; President of China",
+    "organization": "CCP Central Committee",
+    "date": "2024-07-15",
+    "venue_event": "Third Plenary Session of the 20th CCP Central Committee",
+    "quote_en": "We must promote high-quality development of artificial intelligence, cultivate AI industry clusters, and accelerate the integration of AI into all sectors of the economy. The Party must strengthen its leadership over AI development and security.",
+    "quote_zh": "要推动人工智能高质量发展，培育人工智能产业集群，加快人工智能在各行业的融合应用。党要加强对人工智能发展和安全的领导。",
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.xinhuanet.com/politics/2024-07/21/c_1130189310.htm",
+    "topic_tags": [
+      "CCP leadership",
+      "Third Plenary",
+      "AI governance",
+      "policy frameworks",
+      "AI security",
+      "AI development",
+      "security"
+    ],
+    "ai_safety_score": 0.4,
+    "ai_safety_summary": "The statement emphasizes the importance of high-quality development and security in AI but does not provide specific details on governance mechanisms or control measures.",
+    "ai_safety_categories": [
+      "governance_regulation",
+      "alignment_control"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.159861",
+    "tagged_at": "2026-03-17T20:06:09.283695",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:06:09"
+  },
+  {
+    "id": 26,
+    "speaker": "National Development and Reform Commission (NDRC)",
+    "role": "Policy Document",
+    "organization": "NDRC",
+    "date": "2024-06-05",
+    "venue_event": "AI+ Action Plan (人工智能+行动方案)",
+    "quote_en": "China will accelerate AI integration in 12 key sectors including manufacturing, healthcare, education, and transportation. AI development must adhere to the principle of safety first, with red lines that cannot be crossed. Critical infrastructure AI systems must meet strict security certification requirements.",
+    "quote_zh": null,
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.ndrc.gov.cn/fggz/fzzlgh/gjfzgh/202406/t20240605_1388382.html",
+    "topic_tags": [
+      "AI safety",
+      "AI red lines",
+      "critical infrastructure",
+      "AI governance",
+      "AI integration",
+      "security certification",
+      "AI development"
+    ],
+    "ai_safety_score": 0.7,
+    "ai_safety_summary": "The statement emphasizes the importance of safety in AI development and mentions strict security certification requirements for critical infrastructure systems.",
+    "ai_safety_categories": [
+      "governance_regulation",
+      "alignment_control"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.160278",
+    "tagged_at": "2026-03-17T20:06:41.103306",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:06:41"
+  },
+  {
+    "id": 12,
+    "speaker": "Xi Jinping",
+    "role": "General Secretary, CCP; President of China",
+    "organization": "CCP Central Committee",
+    "date": "2024-05-23",
+    "venue_event": "Meeting with French President Macron, Paris",
+    "quote_en": "China and France both believe that AI must be steered in the direction of safety and reliability. We support the UN playing a central coordinating role in AI global governance and oppose the fragmentation of AI governance.",
+    "quote_zh": "中法都认为人工智能必须朝着安全可靠的方向发展。我们支持联合国在人工智能全球治理中发挥核心协调作用，反对人工智能治理碎片化。",
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.xinhuanet.com/world/2024-05/07/c_1310098822.htm",
+    "topic_tags": [
+      "AI safety",
+      "UN AI",
+      "global coordination",
+      "AI governance",
+      "international relations",
+      "international cooperation"
+    ],
+    "ai_safety_score": 0.7,
+    "ai_safety_summary": "The statement highlights China's support for global AI governance and opposes fragmentation, indicating a focus on international cooperation in AI regulation.",
+    "ai_safety_categories": [
+      "governance_regulation",
+      "international_competition"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.158679",
+    "tagged_at": "2026-03-17T20:04:55.132429",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:04:55"
+  },
+  {
+    "id": 18,
+    "speaker": "Wang Yi",
+    "role": "Foreign Minister; Director, Central Foreign Affairs Commission",
+    "organization": "CCP Central Committee / Ministry of Foreign Affairs",
+    "date": "2024-03-07",
+    "venue_event": "Foreign Minister press conference, National People's Congress session",
+    "quote_en": "China has actively promoted the UN-centered global AI governance framework. We advocate that AI should be for good, should be safe, and should serve all countries equally — not become a tool for hegemony or the widening of the technology gap between countries.",
+    "quote_zh": null,
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.fmprc.gov.cn/eng/zxxx_662805/202403/t20240307_11260398.html",
+    "topic_tags": [
+      "AI safety",
+      "hegemony",
+      "AI governance",
+      "technology equity",
+      "international AI",
+      "global cooperation",
+      "UN AI",
+      "technology gap"
+    ],
+    "ai_safety_score": 0.7,
+    "ai_safety_summary": "The statement emphasizes the importance of global AI governance and advocates for AI to serve all countries equally, which has implications for international cooperation and potential risks associated with AI misuse.",
+    "ai_safety_categories": [
+      "governance_regulation",
+      "international_competition"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.159424",
+    "tagged_at": "2026-03-17T20:05:38.885200",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:05:38"
+  },
+  {
+    "id": 10,
+    "speaker": "Xi Jinping",
+    "role": "General Secretary, CCP; President of China",
+    "organization": "CCP Central Committee",
+    "date": "2024-02-19",
+    "venue_event": "World Governments Summit, Abu Dhabi (video address)",
+    "quote_en": "China is willing to work with all countries to strengthen communication and coordination, explore the establishment of an international AI governance framework, and jointly promote the healthy development of AI.",
+    "quote_zh": "中国愿与各国加强沟通协调，探讨建立人工智能国际治理框架，共同促进人工智能健康发展。",
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.xinhuanet.com/world/2024-02/14/c_1212336002.htm",
+    "topic_tags": [
+      "international AI",
+      "AI cooperation",
+      "AI governance",
+      "AI development",
+      "international collaboration"
+    ],
+    "ai_safety_score": 0.6,
+    "ai_safety_summary": "The statement indicates China's willingness to engage in international cooperation on AI governance, which is relevant but not highly specific or direct regarding AI safety.",
+    "ai_safety_categories": [
+      "international_competition",
+      "governance_regulation"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.158357",
+    "tagged_at": "2026-03-17T20:04:41.137930",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:04:41"
+  },
+  {
+    "id": 17,
+    "speaker": "Li Qiang",
+    "role": "Premier, State Council",
+    "organization": "State Council",
+    "date": "2024-01-17",
+    "venue_event": "World Economic Forum Annual Meeting, Davos",
+    "quote_en": "China supports the establishment of a global artificial intelligence governance mechanism. We believe AI should be made safe and controllable. No country should seek unilateral dominance in AI, and the fruits of AI development should benefit all of humanity.",
+    "quote_zh": null,
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.xinhuanet.com/world/2024-01/16/c_1212315982.htm",
+    "topic_tags": [
+      "AI safety",
+      "global cooperation",
+      "AI governance",
+      "Davos",
+      "global AI",
+      "AI controllability"
+    ],
+    "ai_safety_score": 0.7,
+    "ai_safety_summary": "The statement emphasizes global governance and the need for AI to be safe and controllable, indicating a focus on AI risks and control mechanisms.",
+    "ai_safety_categories": [
+      "governance_regulation",
+      "alignment_control"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.159316",
+    "tagged_at": "2026-03-17T20:05:31.007113",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:05:31"
+  },
+  {
+    "id": 19,
+    "speaker": "National Security Commission on Artificial Intelligence (NSCAI equivalent)",
+    "role": "Policy Document",
+    "organization": "CCP Central Committee / State Council",
+    "date": "2023-10-18",
+    "venue_event": "Global AI Governance Initiative (全球人工智能治理倡议)",
+    "quote_en": "We should maintain human control over AI, ensure that AI is always under human supervision and control, and prevent AI from becoming uncontrollable. We oppose using AI to undermine other countries' sovereignty or to threaten international peace and security.",
+    "quote_zh": "应坚持以人为本，确保人工智能始终处于人类监督和控制之下，防止人工智能失控。反对利用人工智能破坏他国主权或威胁国际和平与安全。",
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.mfa.gov.cn/eng/wjbzhd/202310/t20231019_11162655.html",
+    "topic_tags": [
+      "Global AI Governance Initiative",
+      "AI safety",
+      "human oversight",
+      "AI control",
+      "AI governance",
+      "international security",
+      "human-AI interaction"
+    ],
+    "ai_safety_score": 0.7,
+    "ai_safety_summary": "The statement emphasizes human control over AI and opposes its use for undermining sovereignty or international peace, indicating a focus on governance and risk mitigation.",
+    "ai_safety_categories": [
+      "alignment_control",
+      "governance_regulation"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.159531",
+    "tagged_at": "2026-03-17T20:05:46.135418",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:05:46"
+  },
+  {
+    "id": 13,
+    "speaker": "Xi Jinping",
+    "role": "General Secretary, CCP; President of China",
+    "organization": "CCP Central Committee",
+    "date": "2023-10-18",
+    "venue_event": "3rd Belt and Road Forum for International Cooperation",
+    "quote_en": "China puts forward the Global AI Governance Initiative, advocating that AI should be developed for good and for all, that the benefits of AI should be shared, and that AI risks should be governed jointly.",
+    "quote_zh": null,
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.xinhuanet.com/politics/leaders/2023-10/18/c_1129892461.htm",
+    "topic_tags": [
+      "AI safety",
+      "AI governance",
+      "risk management",
+      "Global AI Governance Initiative",
+      "global cooperation",
+      "shared benefits",
+      "AI risks"
+    ],
+    "ai_safety_score": 0.7,
+    "ai_safety_summary": "The statement highlights China's commitment to global AI governance and the responsible development of AI, emphasizing shared benefits and joint risk management.",
+    "ai_safety_categories": [
+      "governance_regulation",
+      "international_competition"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.158816",
+    "tagged_at": "2026-03-17T20:05:02.228811",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:05:02"
+  },
+  {
+    "id": 24,
+    "speaker": "Ministry of Industry and Information Technology (MIIT)",
+    "role": "Policy Document",
+    "organization": "MIIT",
+    "date": "2023-10-11",
+    "venue_event": "Guidelines for Generative AI Model Safety Assessment",
+    "quote_en": "Large AI models must undergo safety assessment before deployment. Assessments cover: whether the model can be used to produce content that undermines state power; whether the model generates discriminatory, violent, or false content; and whether the model's weights and architecture are secure against adversarial attack.",
+    "quote_zh": null,
+    "translation_source": "CSET Georgetown (translation)",
+    "source_url": "https://cset.georgetown.edu/publication/generative-ai-model-safety-assessment/",
+    "topic_tags": [
+      "AI governance",
+      "AI safety assessment",
+      "AI regulation",
+      "content moderation",
+      "model evaluation",
+      "large language model",
+      "safety assessment",
+      "AI security",
+      "adversarial robustness"
+    ],
+    "ai_safety_score": 0.7,
+    "ai_safety_summary": "The statement highlights the importance of safety assessments for large AI models, covering potential risks such as undermining state power, generating harmful content, and security vulnerabilities. This demonstrates a focus on mitigating risks associated with AI deployment.",
+    "ai_safety_categories": [
+      "alignment_control",
+      "governance_regulation",
+      "disinformation"
+    ],
+    "linked_policy_docs": [
+      {
+        "title": "MIIT Generative AI Safety Assessment Guidelines",
+        "url": "https://cset.georgetown.edu/publication/generative-ai-model-safety-assessment/"
+      }
+    ],
+    "scraped_at": "2026-03-17T20:03:22.160061",
+    "tagged_at": "2026-03-17T20:06:25.883747",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:06:25"
+  },
+  {
+    "id": 15,
+    "speaker": "Cyberspace Administration of China (CAC)",
+    "role": "Regulatory Body",
+    "organization": "Cyberspace Administration of China",
+    "date": "2023-07-13",
+    "venue_event": "Measures for the Management of Generative Artificial Intelligence Services",
+    "quote_en": "Providers of generative AI services must uphold core socialist values and must not generate content that subverts state power, endangers national security, spreads false information, or disrupts social order. Providers bear responsibility for their AI-generated content.",
+    "quote_zh": "提供生成式人工智能服务，应当坚持社会主义核心价值观，不得生成颠覆国家政权、危害国家安全、散布虚假信息、扰乱社会秩序等内容。提供者对生成式人工智能服务负有主体责任。",
+    "translation_source": "DigiChina Stanford (translation)",
+    "source_url": "https://digichina.stanford.edu/work/translation-measures-for-the-management-of-generative-artificial-intelligence-services-2023/",
+    "topic_tags": [
+      "AI safety",
+      "AI governance",
+      "content moderation",
+      "AI regulation",
+      "generative AI",
+      "core socialist values"
+    ],
+    "ai_safety_score": 0.4,
+    "ai_safety_summary": "The statement provides guidelines for providers of generative AI services to uphold core socialist values and avoid generating harmful content, which is relevant to governance and regulation.",
+    "ai_safety_categories": [
+      "governance_regulation",
+      "alignment_control"
+    ],
+    "linked_policy_docs": [
+      {
+        "title": "CAC Generative AI Measures 2023",
+        "url": "https://digichina.stanford.edu/work/translation-measures-for-the-management-of-generative-artificial-intelligence-services-2023/"
+      }
+    ],
+    "scraped_at": "2026-03-17T20:03:22.159088",
+    "tagged_at": "2026-03-17T20:05:16.953875",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:05:16"
+  },
+  {
+    "id": 9,
+    "speaker": "Xi Jinping",
+    "role": "General Secretary, CCP; President of China",
+    "organization": "CCP Central Committee",
+    "date": "2023-05-05",
+    "venue_event": "Politburo collective study session on AI governance",
+    "quote_en": "We must grasp the important opportunities presented by artificial intelligence, handle well the major issues concerning its development and safety, and accelerate the construction of an AI power.",
+    "quote_zh": "我们要把握好人工智能发展的重要机遇，处理好发展与安全的关系，加快建设人工智能强国。",
+    "translation_source": "Xinhua (official translation)",
+    "source_url": "https://www.xinhuanet.com/politics/leaders/2023-05/05/c_1129589534.htm",
+    "topic_tags": [
+      "AI safety",
+      "AI governance",
+      "AI power",
+      "AI development"
+    ],
+    "ai_safety_score": 0.4,
+    "ai_safety_summary": "The statement emphasizes the importance of handling major issues concerning AI development and safety, indicating a focus on governance and regulation.",
+    "ai_safety_categories": [
+      "governance_regulation"
+    ],
+    "linked_policy_docs": [],
+    "scraped_at": "2026-03-17T20:03:22.158061",
+    "tagged_at": "2026-03-17T20:04:34.071182",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:04:34"
+  },
+  {
+    "id": 23,
+    "speaker": "State Council of China",
+    "role": "Policy Document",
+    "organization": "State Council",
+    "date": "2023-04-11",
+    "venue_event": "Measures for the Management of Generative AI (Draft for Comment)",
+    "quote_en": "Generative AI products must not generate content that incites subversion of state power or endangers national security. Training data must be legitimate. AI providers must prevent the generation of false information. Algorithms must be subject to security review.",
+    "quote_zh": "生成式人工智能产品不得生成煽动颠覆国家政权或危害国家安全的内容。训练数据必须合法。人工智能提供者须防止生成虚假信息。算法须接受安全审查。",
+    "translation_source": "DigiChina Stanford (translation)",
+    "source_url": "https://digichina.stanford.edu/work/translation-measures-for-the-management-of-generative-artificial-intelligence-services-draft-for-comment-2023/",
+    "topic_tags": [
+      "AI safety",
+      "data integrity",
+      "AI governance",
+      "content moderation",
+      "AI regulation",
+      "algorithm safety",
+      "algorithm review",
+      "national security",
+      "generative AI"
+    ],
+    "ai_safety_score": 0.7,
+    "ai_safety_summary": "The statement addresses the use of generative AI and its potential risks to national security and subversion, as well as requirements for training data legitimacy and algorithmic security review.",
+    "ai_safety_categories": [
+      "alignment_control",
+      "governance_regulation"
+    ],
+    "linked_policy_docs": [
+      {
+        "title": "Generative AI Measures Draft 2023",
+        "url": "https://digichina.stanford.edu/work/translation-measures-for-the-management-of-generative-artificial-intelligence-services-draft-for-comment-2023/"
+      }
+    ],
+    "scraped_at": "2026-03-17T20:03:22.159962",
+    "tagged_at": "2026-03-17T20:06:17.085851",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:06:17"
+  },
+  {
+    "id": 21,
+    "speaker": "Cyberspace Administration of China (CAC)",
+    "role": "Regulatory Body",
+    "organization": "Cyberspace Administration of China",
+    "date": "2022-03-01",
+    "venue_event": "Provisions on the Administration of Deep Synthesis Internet Information Services",
+    "quote_en": "Deep synthesis service providers and users shall not use deep synthesis technology to produce, reproduce, publish, or disseminate illegal information. Providers must label AI-generated content to distinguish it from authentic content and maintain the security of deep synthesis data.",
+    "quote_zh": "深度合成服务提供者和使用者不得利用深度合成技术制作、复制、发布、传播违法信息。提供者须对人工智能生成内容进行标识，以区别于真实内容，并维护深度合成数据安全。",
+    "translation_source": "DigiChina Stanford (translation)",
+    "source_url": "https://digichina.stanford.edu/work/translation-provisions-on-the-administration-of-deep-synthesis-internet-information-services-2022/",
+    "topic_tags": [
+      "illegal information",
+      "disinformation",
+      "AI content labeling",
+      "AI regulation",
+      "deep synthesis",
+      "content labeling",
+      "synthetic media",
+      "deepfakes"
+    ],
+    "ai_safety_score": 0.4,
+    "ai_safety_summary": "The statement addresses the use of deep synthesis technology for illegal purposes and requires labeling of AI-generated content to distinguish it from authentic information. It does not explicitly mention risks, control mechanisms, or governance frameworks related to AI safety.",
+    "ai_safety_categories": [
+      "governance_regulation",
+      "disinformation"
+    ],
+    "linked_policy_docs": [
+      {
+        "title": "Deep Synthesis Provisions (2022)",
+        "url": "https://digichina.stanford.edu/work/translation-provisions-on-the-administration-of-deep-synthesis-internet-information-services-2022/"
+      }
+    ],
+    "scraped_at": "2026-03-17T20:03:22.159759",
+    "tagged_at": "2026-03-17T20:06:02.167711",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:06:02"
+  },
+  {
+    "id": 16,
+    "speaker": "Ministry of Science and Technology (MOST)",
+    "role": "Policy Document",
+    "organization": "Ministry of Science and Technology",
+    "date": "2021-09-25",
+    "venue_event": "New Generation AI Ethics Guidelines (新一代人工智能伦理规范)",
+    "quote_en": "AI activities should be oriented toward human well-being and avoid harming human beings. AI must remain under human supervision and control. Autonomous AI decision-making must be limited in high-risk domains. Humans must retain the ability to correct, shut down, or shut off AI systems.",
+    "quote_zh": "人工智能活动应以促进人类福祉为导向，避免伤害人类。人工智能必须保持在人类的监督和控制之下。自主人工智能在高风险领域的决策必须受到限制。人类必须保留纠正、关闭或停止人工智能系统的能力。",
+    "translation_source": "DigiChina Stanford (translation)",
+    "source_url": "https://digichina.stanford.edu/work/translation-ethics-norms-for-new-generation-artificial-intelligence-2021/",
+    "topic_tags": [
+      "AI safety",
+      "human oversight",
+      "AI control",
+      "AI ethics",
+      "AI governance",
+      "policy frameworks",
+      "human-AI interaction",
+      "AI alignment"
+    ],
+    "ai_safety_score": 0.8,
+    "ai_safety_summary": "The statement emphasizes human-centric AI development and control, which is a strong indicator of AI safety relevance.",
+    "ai_safety_categories": [
+      "alignment_control",
+      "governance_regulation"
+    ],
+    "linked_policy_docs": [
+      {
+        "title": "New Generation AI Ethics Guidelines (2021)",
+        "url": "https://digichina.stanford.edu/work/translation-ethics-norms-for-new-generation-artificial-intelligence-2021/"
+      }
+    ],
+    "scraped_at": "2026-03-17T20:03:22.159202",
+    "tagged_at": "2026-03-17T20:05:23.863074",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:05:23"
+  },
+  {
+    "id": 14,
+    "speaker": "State Council of China",
+    "role": "Policy Document",
+    "organization": "State Council",
+    "date": "2017-07-08",
+    "venue_event": "New Generation AI Development Plan (国家新一代人工智能发展规划)",
+    "quote_en": "By 2030, China's AI theory, technology and application must reach world-leading levels, making China the world's primary AI innovation center. AI safety laws, regulations, and ethics framework must keep pace with AI development.",
+    "quote_zh": "到2030年，人工智能理论、技术与应用总体达到世界领先水平，成为世界主要人工智能创新中心。人工智能安全法律法规和伦理框架要与人工智能发展保持同步。",
+    "translation_source": "CSET Georgetown (translation)",
+    "source_url": "https://cset.georgetown.edu/wp-content/uploads/t0112_next_gen_ai_plan_EN.pdf",
+    "topic_tags": [
+      "AI safety",
+      "AI strategy",
+      "law_and_regulation",
+      "AI governance",
+      "AI regulation",
+      "AI_policy",
+      "ethics_framework",
+      "AI development plan"
+    ],
+    "ai_safety_score": 0.4,
+    "ai_safety_summary": "The statement mentions the development of an AI ethics framework and laws to keep pace with AI progress, indicating some level of governance relevance.",
+    "ai_safety_categories": [
+      "governance_regulation"
+    ],
+    "linked_policy_docs": [
+      {
+        "title": "New Generation AI Development Plan (2017)",
+        "url": "https://cset.georgetown.edu/wp-content/uploads/t0112_next_gen_ai_plan_EN.pdf"
+      }
+    ],
+    "scraped_at": "2026-03-17T20:03:22.158943",
+    "tagged_at": "2026-03-17T20:05:09.334859",
+    "created_at": "2026-03-17T20:03:22",
+    "updated_at": "2026-03-17T20:05:09"
+  }
+]

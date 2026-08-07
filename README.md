@@ -99,6 +99,20 @@ python scripts/sync_db.py \
 
 ---
 
+## Live Site (GitHub Pages)
+
+The tracker is published as a static site at **https://nathanpljohnson.github.io/ccp-ai-tracker/**.
+
+The static build (`VITE_STATIC_DATA=1`) replaces the FastAPI backend with a data snapshot: the frontend loads `frontend/public/statements.json` and does all filtering, search, stats, and pagination client-side.
+
+To refresh the data and republish (exports from the local DB, builds, and force-pushes the `gh-pages` branch):
+
+```bash
+./deploy_pages.sh
+```
+
+---
+
 ## Deployment to Fly.io (Free)
 
 ### Prerequisites

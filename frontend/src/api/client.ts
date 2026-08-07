@@ -1,4 +1,14 @@
 import axios from 'axios'
+import {
+  staticExportUrl,
+  staticFetchSpeakers,
+  staticFetchStatement,
+  staticFetchStatements,
+  staticFetchStats,
+  staticFetchTags,
+} from './staticData'
+
+export const STATIC_DATA = import.meta.env.VITE_STATIC_DATA === '1'
 
 export const api = axios.create({
   baseURL: '/api',
@@ -61,6 +71,7 @@ export interface Filters {
 }
 
 export async function fetchStatements(filters: Filters = {}): Promise<StatementsPage> {
+  if (STATIC_DATA) return staticFetchStatements(filters)
   const params = new URLSearchParams()
   Object.entries(filters).forEach(([k, v]) => {
     if (v === undefined || v === null || v === '') return
@@ -72,27 +83,32 @@ export async function fetchStatements(filters: Filters = {}): Promise<Statements
 }
 
 export async function fetchStatement(id: number): Promise<Statement> {
+  if (STATIC_DATA) return staticFetchStatement(id)
   const { data } = await api.get<Statement>(`/statements/${id}`)
   return data
 }
 
 export async function fetchStats(): Promise<SiteStats> {
+  if (STATIC_DATA) return staticFetchStats()
   const { data } = await api.get<SiteStats>('/stats')
   return data
 }
 
 export async function fetchSpeakers(): Promise<SpeakerCount[]> {
+  if (STATIC_DATA) return staticFetchSpeakers()
   const { data } = await api.get<SpeakerCount[]>('/speakers')
   return data
 }
 
 export async function fetchTags(): Promise<TagCount[]> {
+  if (STATIC_DATA) return staticFetchTags()
   const { data } = await api.get<TagCount[]>('/tags')
   return data
 }
 
 /** Build an export URL that preserves current filters. Opens directly in browser. */
 export function exportUrl(filters: Filters, fmt: 'csv' | 'json'): string {
+  if (STATIC_DATA) return staticExportUrl(fmt)
   const params = new URLSearchParams({ fmt })
   Object.entries(filters).forEach(([k, v]) => {
     if (v === undefined || v === null || v === '' || k === 'page' || k === 'page_size' || k === 'sort_by' || k === 'sort_dir') return
